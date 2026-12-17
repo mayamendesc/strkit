@@ -1,0 +1,5 @@
+[project]
+name = "strkit"
+version = "0.1.0"
+description = "Small pure-Python string helpers"
+requires-python = ">=3.8"
